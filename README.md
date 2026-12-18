@@ -79,7 +79,7 @@ Technologies I've used in academic and personal projects.
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Isa21087/Isa21087/profile-animation/snake.svg" alt="GitHub contribution snake animation" width="100%"/>
+  <img src="./assets/snake.svg" alt="GitHub contribution snake animation" width="100%"/>
 </p>
 
 ## 🌷 Find Me Around the Web
