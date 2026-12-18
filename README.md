@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="./assets/banner.png" alt="Profile banner" width="100%"/>
 </p>
@@ -51,17 +50,19 @@ I'm interested in exploring and learning more about:
 
 ## 🛠️ Languages & Tools
 
-Technologies I've used in academic and personal projects.
+<p align="center">
+  Technologies I've used in academic and personal projects.
+</p>
 
-### Programming Languages
+<h3 align="center">Programming Languages</h3>
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,java,py" alt="C++, Java and Python"/>
 </p>
 
-### Development Tools & Environments
+<h3 align="center">Development Tools & Environments</h3>
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" alt="Development tools"/>
 </p>
 
