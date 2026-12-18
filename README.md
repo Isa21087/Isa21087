@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Isa21087/Isa21087/main/Encabezado%20README.png" alt="Profile banner" width="100%"/>
+  <img src="./assets/banner.png" alt="Profile banner" width="100%"/>
 </p>
 
 <h1 align="center">Hi, I'm Isabella! 👋</h1>
