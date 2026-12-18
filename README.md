@@ -76,6 +76,12 @@ Technologies I've used in academic and personal projects.
   <img src="https://streak-stats.demolab.com/?user=Isa21087&theme=catppuccin-mocha&hide_border=true" alt="GitHub Streak"/>
 </p>
 
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Isa21087/Isa21087/profile-animation/snake.svg" alt="GitHub contribution snake animation" width="100%"/>
+</p>
+
 ## 🌷 Find Me Around the Web
 
 <p align="center">
