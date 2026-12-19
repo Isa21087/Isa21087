@@ -6,11 +6,14 @@
   <img src="./assets/banner.png" alt="Profile banner" width="100%"/>
 </p>
 
-<h1 align="center">Hola, soy Isabella 👋</h1>
+<h1 align="center">Hola, soy Isabella 🌷</h1>
 
-<h3 align="center">
-  Estudiante colombiana de Ingeniería de Sistemas en la Pontificia Universidad Javeriana
-</h3>
+<h3 align="center">Estudiante de Ingeniería de Sistemas</h3>
+
+<p align="center">
+  Pontificia Universidad Javeriana · Colombia 🇨🇴
+</p>
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Isa21087&label=Profile%20views&color=cba6f7&style=flat-square" alt="Profile views"/>
@@ -30,28 +33,32 @@
 
 ## ✨ Sobre mí
 
-Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, Colombia. Actualmente estoy explorando diferentes áreas de la tecnología y el desarrollo de software.
+Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, Colombia, con especial interés en comprender cómo se diseña, organiza y desarrolla el software.
 
-Me genera especial curiosidad entender cómo se diseña, organiza y construye el software, desde una idea inicial hasta una solución que pueda generar un impacto positivo.
-
-- 🎓 Actualmente cursando mi carrera universitaria.
-- 🌱 Fortaleciendo mis habilidades de programación y desarrollo de software.
-- 💡 Interesada en la tecnología, la creatividad y la innovación.
-- 🤝 Abierta a oportunidades de aprendizaje, colaboraciones y nuevos desafíos.
+- 🌱 Actualmente fortaleciendo mis habilidades de programación y desarrollo de software.
+- 🤝 Abierta a oportunidades de aprendizaje y proyectos colaborativos.
 - 🚜 Dato curioso: aprendí a manejar un tractor antes que una bicicleta.
+
 
 ## 🔎 Áreas de interés
 
-Estas son algunas de las áreas que me gustaría explorar durante mi formación profesional:
+<p align="center">
+  Áreas que me gustaría explorar durante mi formación.
+</p>
 
-- Diseño y arquitectura de software.
-- Desarrollo backend, web y móvil.
-- Cloud Computing, DevOps y automatización.
-- Inteligencia artificial.
-- Ciberseguridad.
-- Innovación y productos tecnológicos.
-- Algoritmos y resolución de problemas.
-- Liderazgo y gestión de proyectos tecnológicos.
+<p align="center">
+  <img src="https://img.shields.io/badge/Diseño%20y%20Arquitectura%20de%20Software-cba6f7?style=flat-square" alt="Diseño y Arquitectura de Software"/>
+  <img src="https://img.shields.io/badge/Backend-89b4fa?style=flat-square" alt="Backend"/>
+  <img src="https://img.shields.io/badge/Web%20y%20Móvil-b4befe?style=flat-square" alt="Web y Móvil"/>
+  <img src="https://img.shields.io/badge/Cloud%20Computing-94e2d5?style=flat-square" alt="Cloud Computing"/>
+  <img src="https://img.shields.io/badge/DevOps%20y%20Automatización-a6e3a1?style=flat-square" alt="DevOps y Automatización"/>
+  <img src="https://img.shields.io/badge/Inteligencia%20Artificial-f5c2e7?style=flat-square" alt="Inteligencia Artificial"/>
+  <img src="https://img.shields.io/badge/Ciberseguridad-f38ba8?style=flat-square" alt="Ciberseguridad"/>
+  <img src="https://img.shields.io/badge/Algoritmos%20y%20Resolución%20de%20Problemas-f9e2af?style=flat-square" alt="Algoritmos y Resolución de Problemas"/>
+  <img src="https://img.shields.io/badge/Tecnología%20e%20Innovación-fab387?style=flat-square" alt="Tecnología e Innovación"/>
+  <img src="https://img.shields.io/badge/Gestión%20de%20Proyectos%20y%20Liderazgo-cba6f7?style=flat-square" alt="Gestión de Proyectos y Liderazgo"/>
+</p>
+
 
 ## 🛠️ Lenguajes y herramientas
 
@@ -80,26 +87,6 @@ Estas son algunas de las áreas que me gustaría explorar durante mi formación 
 <p align="center">
   También he explorado JavaFX, ROS 2, Gazebo y MQTT mediante proyectos prácticos.
 </p>
-
-## 💻 Proyectos destacados
-
-Una selección de proyectos que representan diferentes etapas de mi formación.
-
-| Proyecto | Descripción |
-| :--- | :--- |
-| [FastBite Order Manager](https://github.com/Isa21087/fastbite-order-manager-javafx) | Aplicación de escritorio en JavaFX para explorar MVC, SOLID y GRASP. |
-| [Risk Data Structures](https://github.com/Isa21087/risk-data-structures) | Proyecto colaborativo en C++ con estructuras de datos, grafos y compresión Huffman. |
-| [Malla Curricular PUJ](https://github.com/Isa21087/Malla-Sistemas-PUJ) | Aplicación web interactiva para visualizar y organizar el progreso académico. |
-| [Krypto Monitor](https://github.com/Isa21087/krypto-monitor) | Proyecto colaborativo de IoT que integra Python, Arduino y comunicación MQTT. |
-| [Marrakech](https://github.com/Isa21087/marrakech-board-game) | Proyecto individual en C++ desarrollado durante mi primer semestre. |
-
-## 🎓 Más allá del aula
-
-He participado en proyectos colaborativos de IEEE Robotics and Automation Society (RAS) Javeriana Colombia, explorando la integración entre software, hardware y simulación.
-
-- [Robotic Arm R2D2](https://github.com/Isa21087/RAS-robotic-arm-R2D2) — Control de un brazo robótico mediante ROS 2, Arduino y joystick.
-- [Junior 2 Drone Autonomy](https://github.com/Isa21087/junior2-drone-autonomy) — Exploración de simulación de drones e integración de sensores mediante PX4, ROS 2 y Gazebo. Actualmente pausado.
-
 
 ## 📊 Estadísticas de GitHub
 
