@@ -3,14 +3,17 @@
 </p>
 
 <p align="center">
-  <img src="./assets/banner.png" alt="Profile banner" width="100%"/>
+  <img src="./assets/banner-coding-animated.svg" alt="Isabella's animated profile banner" width="100%"/>
 </p>
 
-<h1 align="center">Hi, I'm Isabella! 👋</h1>
+<h1 align="center">Hi, I'm Isabella! 🌷</h1>
 
-<h3 align="center">
-  Colombian Systems Engineering Student at Pontificia Universidad Javeriana
-</h3>
+<h3 align="center">Systems Engineering Student</h3>
+
+<p align="center">
+  Pontificia Universidad Javeriana · Colombia 🇨🇴
+</p>
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Isa21087&label=Profile%20views&color=cba6f7&style=flat-square" alt="Profile views"/>
@@ -30,28 +33,32 @@
 
 ## ✨ About Me
 
-I'm a Systems Engineering student at Pontificia Universidad Javeriana, Colombia, currently exploring different areas of technology and software development.
+I'm a Systems Engineering student at Pontificia Universidad Javeriana, Colombia, with a particular interest in understanding how software is designed, organized and developed.
 
-I'm particularly curious about how software is designed, organized and built, from an initial idea to a solution that can make a difference.
-
-- 🎓 Currently pursuing my degree in Systems Engineering.
-- 🌱 Strengthening my programming and software development skills.
-- 💡 Interested in technology, creativity and innovation.
-- 🤝 Open to learning opportunities, collaborations and new challenges.
+- 🌱 Currently strengthening my programming and software development skills.
+- 🤝 Open to learning opportunities and collaborative projects.
 - 🚜 Fun fact: I learned to drive a tractor before riding a bicycle.
+
 
 ## 🔎 Areas of Interest
 
-These are areas I'd love to explore throughout my professional journey:
+<p align="center">
+  Areas I'd like to explore during my degree.
+</p>
 
-- Software Design & Architecture
-- Backend, Web & Mobile Development
-- Cloud Computing, DevOps & Automation
-- Artificial Intelligence
-- Cybersecurity
-- Technology & Product Innovation
-- Algorithms & Problem Solving
-- Technology Project Management & Leadership
+<p align="center">
+  <img src="https://img.shields.io/badge/Software%20Design%20%26%20Architecture-cba6f7?style=flat-square" alt="Software Design and Architecture"/>
+  <img src="https://img.shields.io/badge/Backend-89b4fa?style=flat-square" alt="Backend"/>
+  <img src="https://img.shields.io/badge/Web%20%26%20Mobile-b4befe?style=flat-square" alt="Web and Mobile"/>
+  <img src="https://img.shields.io/badge/Cloud%20Computing-94e2d5?style=flat-square" alt="Cloud Computing"/>
+  <img src="./assets/interests/devops.svg" alt="DevOps and Automation"/>
+  <img src="./assets/interests/ai.svg" alt="Artificial Intelligence"/>
+  <img src="./assets/interests/cybersecurity.svg" alt="Cybersecurity"/>
+  <img src="https://img.shields.io/badge/Algorithms%20%26%20Problem%20Solving-f9e2af?style=flat-square" alt="Algorithms and Problem Solving"/>
+  <img src="https://img.shields.io/badge/Technology%20%26%20Innovation-fab387?style=flat-square" alt="Technology and Innovation"/>
+  <img src="https://img.shields.io/badge/Project%20Management%20%26%20Leadership-cba6f7?style=flat-square" alt="Project Management and Leadership"/>
+</p>
+
 
 ## 🛠️ Languages & Tools
 
@@ -80,26 +87,6 @@ These are areas I'd love to explore throughout my professional journey:
 <p align="center">
   I've also explored JavaFX, ROS 2, Gazebo and MQTT through hands-on projects.
 </p>
-
-## 💻 Selected Projects
-
-A collection of projects representing different stages of my learning journey.
-
-| Project | Description |
-| :--- | :--- |
-| [FastBite Order Manager](https://github.com/Isa21087/fastbite-order-manager-javafx) | JavaFX desktop application exploring MVC, SOLID and GRASP principles. |
-| [Risk Data Structures](https://github.com/Isa21087/risk-data-structures) | Collaborative C++ project involving data structures, graphs and Huffman compression. |
-| [PUJ Curriculum Tracker](https://github.com/Isa21087/Malla-Sistemas-PUJ) | Interactive web application for tracking academic progress. |
-| [Krypto Monitor](https://github.com/Isa21087/krypto-monitor) | Collaborative IoT project integrating Python, Arduino and MQTT communication. |
-| [Marrakech](https://github.com/Isa21087/marrakech-board-game) | Individual C++ project developed during my first semester. |
-
-## 🎓 Beyond the Classroom
-
-I've participated in collaborative projects within the IEEE Robotics and Automation Society (RAS) Javeriana Colombia, exploring software, hardware and simulation.
-
-- [Robotic Arm R2D2](https://github.com/Isa21087/RAS-robotic-arm-R2D2) — Robotic arm control using ROS 2, Arduino and joystick input.
-- [Junior 2 Drone Autonomy](https://github.com/Isa21087/junior2-drone-autonomy) — Exploration of drone simulation and sensor integration using PX4, ROS 2 and Gazebo. Currently paused.
-
 
 ## 📊 GitHub Stats
 
