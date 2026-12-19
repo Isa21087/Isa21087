@@ -51,9 +51,9 @@ I'm a Systems Engineering student at Pontificia Universidad Javeriana, Colombia,
   <img src="https://img.shields.io/badge/Backend-89b4fa?style=flat-square" alt="Backend"/>
   <img src="https://img.shields.io/badge/Web%20%26%20Mobile-b4befe?style=flat-square" alt="Web and Mobile"/>
   <img src="https://img.shields.io/badge/Cloud%20Computing-94e2d5?style=flat-square" alt="Cloud Computing"/>
-  <img src="https://img.shields.io/badge/DevOps%20%26%20Automation-a6e3a1?style=flat-square" alt="DevOps and Automation"/>
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-f5c2e7?style=flat-square" alt="Artificial Intelligence"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-f38ba8?style=flat-square" alt="Cybersecurity"/>
+  <img src="./assets/interests/devops.svg" alt="DevOps and Automation"/>
+  <img src="./assets/interests/ai.svg" alt="Artificial Intelligence"/>
+  <img src="./assets/interests/cybersecurity.svg" alt="Cybersecurity"/>
   <img src="https://img.shields.io/badge/Algorithms%20%26%20Problem%20Solving-f9e2af?style=flat-square" alt="Algorithms and Problem Solving"/>
   <img src="https://img.shields.io/badge/Technology%20%26%20Innovation-fab387?style=flat-square" alt="Technology and Innovation"/>
   <img src="https://img.shields.io/badge/Project%20Management%20%26%20Leadership-cba6f7?style=flat-square" alt="Project Management and Leadership"/>

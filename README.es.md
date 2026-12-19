@@ -14,7 +14,6 @@
   Pontificia Universidad Javeriana · Colombia 🇨🇴
 </p>
 
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Isa21087&label=Profile%20views&color=cba6f7&style=flat-square" alt="Profile views"/>
 </p>
@@ -30,7 +29,6 @@
 
 ---
 
-
 ## ✨ Sobre mí
 
 Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, Colombia, con especial interés en comprender cómo se diseña, organiza y desarrolla el software.
@@ -38,7 +36,6 @@ Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana
 - 🌱 Actualmente fortaleciendo mis habilidades de programación y desarrollo de software.
 - 🤝 Abierta a oportunidades de aprendizaje y proyectos colaborativos.
 - 🚜 Dato curioso: aprendí a manejar un tractor antes que una bicicleta.
-
 
 ## 🔎 Áreas de interés
 
@@ -51,14 +48,13 @@ Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana
   <img src="https://img.shields.io/badge/Backend-89b4fa?style=flat-square" alt="Backend"/>
   <img src="https://img.shields.io/badge/Web%20y%20Móvil-b4befe?style=flat-square" alt="Web y Móvil"/>
   <img src="https://img.shields.io/badge/Cloud%20Computing-94e2d5?style=flat-square" alt="Cloud Computing"/>
-  <img src="https://img.shields.io/badge/DevOps%20y%20Automatización-a6e3a1?style=flat-square" alt="DevOps y Automatización"/>
-  <img src="https://img.shields.io/badge/Inteligencia%20Artificial-f5c2e7?style=flat-square" alt="Inteligencia Artificial"/>
-  <img src="https://img.shields.io/badge/Ciberseguridad-f38ba8?style=flat-square" alt="Ciberseguridad"/>
+    <img src="./assets/interests/devops-es.svg" alt="DevOps y Automatización"/>
+  <img src="./assets/interests/ai-es.svg" alt="Inteligencia Artificial"/>
+  <img src="./assets/interests/cybersecurity-es.svg" alt="Ciberseguridad"/>
   <img src="https://img.shields.io/badge/Algoritmos%20y%20Resolución%20de%20Problemas-f9e2af?style=flat-square" alt="Algoritmos y Resolución de Problemas"/>
   <img src="https://img.shields.io/badge/Tecnología%20e%20Innovación-fab387?style=flat-square" alt="Tecnología e Innovación"/>
   <img src="https://img.shields.io/badge/Gestión%20de%20Proyectos%20y%20Liderazgo-cba6f7?style=flat-square" alt="Gestión de Proyectos y Liderazgo"/>
 </p>
-
 
 ## 🛠️ Lenguajes y herramientas
 
