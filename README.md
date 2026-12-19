@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/banner.png" alt="Profile banner" width="100%"/>
+  <img src="./assets/banner-coding-animated.svg" alt="Isabella's animated profile banner" width="100%"/>
 </p>
 
 <h1 align="center">Hi, I'm Isabella! 🌷</h1>
